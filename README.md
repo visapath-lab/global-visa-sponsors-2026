@@ -136,4 +136,4 @@ print(jobs[["posted_at", "country_iso", "employer", "title", "visapath_url"]].he
 
 VisaPath Research Team & Li, W. (2026). *2026 Global Work-Visa Sponsorship & Direct-ATS Hiring Benchmark (Aggregate Statistical Tables)*, version 1.0.0. [Zenodo DOI 10.5281/zenodo.24963676](https://doi.org/10.5281/zenodo.24963676).
 
-The daily tables are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the refresh date when reusing a daily extract. [Dataset repository](https://github.com/fidaademirdag-lab/global-visa-sponsors-2026)
+The daily tables are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the refresh date when reusing a daily extract. [Dataset repository](https://github.com/visapath-lab/global-visa-sponsors-2026)
