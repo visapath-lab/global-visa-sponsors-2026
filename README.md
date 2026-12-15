@@ -3,11 +3,11 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963676.svg)](https://doi.org/10.5281/zenodo.24963676)
 [![CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-The VisaPath snapshot covers **8,972,172 live direct-ATS openings** across **111 sources** and **416,268 official government sponsor records**. The aggregate benchmark is archived under [Zenodo DOI 10.5281/zenodo.24963676](https://doi.org/10.5281/zenodo.24963676).
+The VisaPath snapshot covers **10,091,241 live direct-ATS openings** across **111 sources** and **416,130 official government sponsor records**. The aggregate benchmark is archived under [Zenodo DOI 10.5281/zenodo.24963676](https://doi.org/10.5281/zenodo.24963676).
 
 ## Daily 2,000 Verified Visa-Sponsoring SWE, AI & Tech Jobs (Auto-Updated Daily)
 
-Refreshed **2026-12-14 UTC**. The feed selects up to 2,000 distinct open roles across nine countries. Of today's entries, **708** carry a register match and **1,292** carry direct-hiring verification only.
+Refreshed **2026-12-15 UTC**. The feed selects up to 2,000 distinct open roles across nine countries. Of today's entries, **708** carry a register match and **1,292** carry direct-hiring verification only.
 
 **Register match** means the employer or a matched subsidiary appears in a government sponsor record. **Hiring verified** means VisaPath verified an opening on the employer’s hiring board. For that badge, government registration is unconfirmed. The visa route is a country search track. Check the employer’s posting for sponsorship terms and current availability.
 
@@ -78,40 +78,40 @@ Refreshed **2026-12-14 UTC**. The feed selects up to 2,000 distinct open roles a
 
 ## 15-Country Visa Sponsorship & Hidden-Rejection Matrix
 
-Snapshot `20261213T213053241829Z` links **459,609** openings to sponsor records. **10,766** postings explicitly mention sponsorship and **193,117** state a sponsorship or local work authorization restriction. [Global Hiring & Hidden-Rejection Data Report](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
+Snapshot `20261214T221710486153Z` links **579,265** openings to sponsor records. **13,912** postings explicitly mention sponsorship and **212,950** state a sponsorship or local work authorization restriction. [Global Hiring & Hidden-Rejection Data Report](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
 
 | Country | Active Jobs Audited | Registered Sponsor Roles | Explicit Visa Mention | Explicit "No Visa" Trap | Salary Disclosed % | Remote / Hybrid % |
 |---|---:|---:|---:|---:|---:|---:|
-| **United States (US)** | 3,181,542 | 414,308 (13.02%) | 6,305 | 125,535 (3.95%) | 11.16% | 4.5% |
-| **Germany (DE)** | 1,716,699 | 0 (0.0%) | 28 | 640 (0.04%) | 8.26% | 2.14% |
-| **France (FR)** | 630,924 | 0 (0.0%) | 10 | 175 (0.03%) | 2.65% | 3.97% |
-| **Netherlands (NL)** | 353,305 | 5,261 (1.49%) | 31 | 648 (0.18%) | 3.06% | 1.03% |
-| **Belgium (BE)** | 259,592 | 0 (0.0%) | 21 | 283 (0.11%) | 0.12% | 0.57% |
-| **Canada (CA)** | 227,664 | 5,774 (2.54%) | 63 | 38,880 (17.08%) | 2.87% | 6.49% |
-| **United Kingdom (GB)** | 157,881 | 26,506 (16.79%) | 682 | 8,277 (5.24%) | 3.1% | 13.12% |
-| **Spain (ES)** | 121,757 | 0 (0.0%) | 51 | 354 (0.29%) | 26.6% | 4.39% |
-| **Singapore (SG)** | 118,501 | 0 (0.0%) | 235 | 545 (0.46%) | 65.54% | 1.96% |
-| **Sweden (SE)** | 112,598 | 0 (0.0%) | 8 | 312 (0.28%) | 0.07% | 1.11% |
-| **Japan (JP)** | 110,398 | 0 (0.0%) | 78 | 275 (0.25%) | 0.19% | 2.99% |
-| **Switzerland (CH)** | 85,249 | 0 (0.0%) | 90 | 192 (0.23%) | 0.9% | 1.58% |
-| **Australia (AU)** | 51,591 | 5,239 (10.15%) | 166 | 1,401 (2.72%) | 0.49% | 7.05% |
-| **Ireland (IE)** | 15,674 | 1,488 (9.49%) | 125 | 405 (2.58%) | 1.75% | 11.78% |
-| **New Zealand (NZ)** | 6,517 | 1,033 (15.85%) | 40 | 467 (7.17%) | 1.04% | 7.18% |
+| **United States (US)** | 3,654,257 | 530,441 (14.52%) | 6,807 | 142,649 (3.9%) | 11.61% | 4.36% |
+| **Germany (DE)** | 1,880,716 | 0 (0.0%) | 32 | 814 (0.04%) | 8.02% | 2.18% |
+| **France (FR)** | 644,923 | 0 (0.0%) | 11 | 181 (0.03%) | 2.64% | 4.05% |
+| **Netherlands (NL)** | 362,123 | 5,508 (1.52%) | 31 | 707 (0.2%) | 3.72% | 1.14% |
+| **Belgium (BE)** | 262,045 | 0 (0.0%) | 21 | 292 (0.11%) | 0.13% | 0.62% |
+| **Canada (CA)** | 240,417 | 6,069 (2.52%) | 62 | 39,158 (16.29%) | 3.05% | 6.85% |
+| **United Kingdom (GB)** | 174,514 | 29,230 (16.75%) | 714 | 8,801 (5.04%) | 2.85% | 13.06% |
+| **Japan (JP)** | 138,280 | 0 (0.0%) | 98 | 345 (0.25%) | 0.19% | 2.71% |
+| **Spain (ES)** | 134,652 | 0 (0.0%) | 58 | 372 (0.28%) | 23.79% | 4.22% |
+| **Singapore (SG)** | 123,234 | 0 (0.0%) | 265 | 574 (0.47%) | 63.53% | 2.1% |
+| **Sweden (SE)** | 114,928 | 0 (0.0%) | 8 | 316 (0.27%) | 0.08% | 1.15% |
+| **Switzerland (CH)** | 89,094 | 0 (0.0%) | 102 | 191 (0.21%) | 1.04% | 1.66% |
+| **Australia (AU)** | 54,916 | 5,442 (9.91%) | 195 | 1,453 (2.65%) | 0.53% | 8.1% |
+| **Ireland (IE)** | 17,061 | 1,513 (8.87%) | 141 | 454 (2.66%) | 1.54% | 11.98% |
+| **New Zealand (NZ)** | 6,920 | 1,062 (15.35%) | 40 | 483 (6.98%) | 0.85% | 7.44% |
 
 ## Disclosed Software Engineering Pay Benchmarks
 
 | Country | Active SWE Roles | Registered Sponsor SWE Roles | Disclosed Pay Range (P25–P75) | Top ATS Skills |
 |---|---:|---:|---|---|
-| **United States (US)** | 28,049 | 6,605 (998 sponsors) | USD 135,225 – 280,000/yr (n=6,134 native-currency postings) | communication, python, java, aws |
-| **United Kingdom (GB)** | 2,320 | 363 (161 sponsors) | GBP 70,062 – 152,500/yr (n=123 native-currency postings) | communication, python, aws, java |
-| **Germany (DE)** | 5,354 | 1 (1 sponsor) | EUR 50,000 – 80,000/yr (n=458 native-currency postings) | java, python, docker, javascript |
-| **Netherlands (NL)** | 2,006 | 71 (51 sponsors) | Verify against statutory visa salary floor | plc, python, java, azure |
-| **Canada (CA)** | 3,458 | 59 (23 sponsors) | CAD 100,000 – 200,000/yr (n=132 native-currency postings) | communication, java, python, aws |
-| **Australia (AU)** | 499 | 45 (17 sponsors) | Verify against statutory visa salary floor | communication, python, aws, javascript |
-| **Ireland (IE)** | 483 | 67 (12 sponsors) | EUR 87,300 – 145,000/yr (n=13 native-currency postings) | java, communication, aws, python |
-| **Singapore (SG)** | 1,712 | 7 (5 sponsors) | SGD 4,500 – 11,000/mo (n=727 native-currency postings) | communication, java, python, aws |
-| **New Zealand (NZ)** | 71 | 18 (7 sponsors) | Verify against statutory visa salary floor | communication, azure, react, aws |
-| **Switzerland (CH)** | 587 | 0 (0 sponsors) | Verify against statutory visa salary floor | java, python, communication, kubernetes |
+| **United States (US)** | 31,489 | 7,560 (1,120 sponsors) | USD 137,000 – 282,816/yr (n=6,454 native-currency postings) | communication, python, java, aws |
+| **United Kingdom (GB)** | 2,516 | 381 (167 sponsors) | GBP 70,125 – 160,000/yr (n=125 native-currency postings) | communication, python, java, aws |
+| **Germany (DE)** | 5,764 | 1 (1 sponsor) | EUR 50,000 – 80,000/yr (n=516 native-currency postings) | java, python, docker, javascript |
+| **Netherlands (NL)** | 2,082 | 83 (53 sponsors) | Verify against statutory visa salary floor | plc, python, java, azure |
+| **Canada (CA)** | 3,552 | 68 (27 sponsors) | CAD 100,000 – 200,000/yr (n=140 native-currency postings) | communication, python, java, javascript |
+| **Australia (AU)** | 579 | 47 (17 sponsors) | Verify against statutory visa salary floor | communication, python, javascript, aws |
+| **Ireland (IE)** | 552 | 66 (12 sponsors) | EUR 87,300 – 153,750/yr (n=11 native-currency postings) | java, communication, aws, python |
+| **Singapore (SG)** | 1,846 | 7 (5 sponsors) | SGD 4,500 – 11,000/mo (n=726 native-currency postings) | communication, java, python, javascript |
+| **New Zealand (NZ)** | 68 | 19 (6 sponsors) | Verify against statutory visa salary floor | communication, azure, aws, javascript |
+| **Switzerland (CH)** | 625 | 0 (0 sponsors) | Verify against statutory visa salary floor | java, python, communication, kubernetes |
 
 [Work Visa Salary Threshold & Net Take-Home Pay Calculator](https://visaspaths.com/guides/work-visa-net-salary-threshold-calculator-2026/)
 
