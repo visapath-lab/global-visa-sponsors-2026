@@ -1,6 +1,6 @@
 # United Kingdom SWE, AI & Tech Visa Jobs
 
-Daily refresh **2026-12-15 UTC** · **306 openings** · UK Skilled Worker
+Daily refresh **2026-12-16 UTC** · **306 openings** · UK Skilled Worker
 
 **Register match** means the employer or a matched subsidiary appears in a government sponsor record. **Hiring verified** means VisaPath verified an opening on the employer’s hiring board. For that badge, government registration is unconfirmed. The visa route is a country search track. Check the employer’s posting for sponsorship terms and current availability.
 

@@ -5,7 +5,7 @@
   "zenodo_url": "https://zenodo.org/records/24963676",
   "license": "CC-BY-4.0",
   "snapshot_version": "20261214T221710486153Z",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "global_totals": {
     "active_direct_ats_jobs": 10091241,
     "ats_and_official_sources": 111,
@@ -33,7 +33,7 @@
       "active_hiring_employers": 134660,
       "active_registered_sponsor_employers": 7314,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "DE",
@@ -52,7 +52,7 @@
       "active_hiring_employers": 195138,
       "active_registered_sponsor_employers": 17,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "FR",
@@ -71,7 +71,7 @@
       "active_hiring_employers": 0,
       "active_registered_sponsor_employers": 0,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "NL",
@@ -90,7 +90,7 @@
       "active_hiring_employers": 6733,
       "active_registered_sponsor_employers": 569,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "BE",
@@ -109,7 +109,7 @@
       "active_hiring_employers": 0,
       "active_registered_sponsor_employers": 0,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "CA",
@@ -128,7 +128,7 @@
       "active_hiring_employers": 44386,
       "active_registered_sponsor_employers": 452,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "GB",
@@ -147,7 +147,7 @@
       "active_hiring_employers": 15383,
       "active_registered_sponsor_employers": 2014,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "JP",
@@ -166,7 +166,7 @@
       "active_hiring_employers": 0,
       "active_registered_sponsor_employers": 0,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "ES",
@@ -185,7 +185,7 @@
       "active_hiring_employers": 0,
       "active_registered_sponsor_employers": 0,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "SG",
@@ -204,7 +204,7 @@
       "active_hiring_employers": 18451,
       "active_registered_sponsor_employers": 21,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "SE",
@@ -223,7 +223,7 @@
       "active_hiring_employers": 0,
       "active_registered_sponsor_employers": 0,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "CH",
@@ -242,7 +242,7 @@
       "active_hiring_employers": 11277,
       "active_registered_sponsor_employers": 3,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "AU",
@@ -261,7 +261,7 @@
       "active_hiring_employers": 4079,
       "active_registered_sponsor_employers": 210,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "IE",
@@ -280,7 +280,7 @@
       "active_hiring_employers": 2317,
       "active_registered_sponsor_employers": 243,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     },
     {
       "country_iso": "NZ",
@@ -299,7 +299,7 @@
       "active_hiring_employers": 1114,
       "active_registered_sponsor_employers": 120,
       "snapshot_version": "20261214T221710486153Z",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
     }
   ]
 }
