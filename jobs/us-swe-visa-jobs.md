@@ -1,6 +1,6 @@
 # United States SWE, AI & Tech Visa Jobs
 
-Daily refresh **2026-12-16 UTC** · **492 openings** · H-1B / F-1 STEM OPT / O-1
+Daily refresh **2026-12-17 UTC** · **492 openings** · H-1B / F-1 STEM OPT / O-1
 
 **Register match** means the employer or a matched subsidiary appears in a government sponsor record. **Hiring verified** means VisaPath verified an opening on the employer’s hiring board. For that badge, government registration is unconfirmed. The visa route is a country search track. Check the employer’s posting for sponsorship terms and current availability.
 

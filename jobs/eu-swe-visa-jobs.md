@@ -1,6 +1,6 @@
 # Netherlands, Germany & Ireland SWE, AI & Tech Visa Jobs
 
-Daily refresh **2026-12-16 UTC** · **509 openings** · NL IND Highly Skilled Migrant · DE EU Blue Card · IE Critical Skills
+Daily refresh **2026-12-17 UTC** · **509 openings** · NL IND Highly Skilled Migrant · DE EU Blue Card · IE Critical Skills
 
 **Register match** means the employer or a matched subsidiary appears in a government sponsor record. **Hiring verified** means VisaPath verified an opening on the employer’s hiring board. For that badge, government registration is unconfirmed. The visa route is a country search track. Check the employer’s posting for sponsorship terms and current availability.
 
