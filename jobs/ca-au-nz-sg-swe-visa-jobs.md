@@ -1,6 +1,6 @@
 # Canada, Australia, New Zealand & Singapore SWE, AI & Tech Visa Jobs
 
-Daily refresh **2026-12-17 UTC** · **693 openings** · CA GTS / LMIA · AU subclass 482 · NZ AEWV · SG Employment Pass
+Daily refresh **2026-12-18 UTC** · **693 openings** · CA GTS / LMIA · AU subclass 482 · NZ AEWV · SG Employment Pass
 
 **Register match** means the employer or a matched subsidiary appears in a government sponsor record. **Hiring verified** means VisaPath verified an opening on the employer’s hiring board. For that badge, government registration is unconfirmed. The visa route is a country search track. Check the employer’s posting for sponsorship terms and current availability.
 

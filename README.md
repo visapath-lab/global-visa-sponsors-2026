@@ -7,7 +7,7 @@ The VisaPath snapshot covers **10,182,964 live direct-ATS openings** across **11
 
 ## Daily 2,000 Verified Visa-Sponsoring SWE, AI & Tech Jobs (Auto-Updated Daily)
 
-Refreshed **2026-12-17 UTC**. The feed selects up to 2,000 distinct open roles across nine countries. Of today's entries, **708** carry a register match and **1,292** carry direct-hiring verification only.
+Refreshed **2026-12-18 UTC**. The feed selects up to 2,000 distinct open roles across nine countries. Of today's entries, **708** carry a register match and **1,292** carry direct-hiring verification only.
 
 **Register match** means the employer or a matched subsidiary appears in a government sponsor record. **Hiring verified** means VisaPath verified an opening on the employer’s hiring board. For that badge, government registration is unconfirmed. The visa route is a country search track. Check the employer’s posting for sponsorship terms and current availability.
 
